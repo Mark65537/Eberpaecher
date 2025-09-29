@@ -1,0 +1,288 @@
+* {	
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px 0px 0px;
+	color: #4a4a4a;
+	font-family: Arial;
+	font-size: 11px;	
+	line-height: 14px;
+	background-color: transparent;
+	text-align: left;
+}
+
+-webkit-text-size-adjust:none;
+
+*|*:-moz-any-link:focus {
+	outline: none;
+}
+
+html, body {
+	background: url(../gfx/bg_page.gif) repeat-x left top;
+	background-color: transparent;
+	text-align: left;
+}
+
+h1 {
+	text-transform:uppercase;
+	padding-bottom:10px;
+}
+
+p {
+	padding-bottom:15px;
+}
+
+a {
+	text-decoration: none;
+}
+img {
+	vertical-align: top;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+#page {
+	width: 993px;
+	height: auto;
+	padding: 0px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	overflow: hidden;
+	min-height: 500px;
+}
+
+
+/** HEADER - header, logo, lang-menu, top-menu - start **/
+#header {
+	float: left;
+	width: 992px;
+	height: 95px;
+	background-color: #e6e6e6;	
+	border-right: 1px solid #FFFFFF;
+}
+
+#logo {
+	float: left;
+	width: 993px;
+	height: 90px;
+}
+
+#lang-menu {
+	float: left;
+	width: 300px;
+	padding-top: 5px;
+}
+
+#lang-menu ul{
+	list-style-image: none;
+	list-style-position: outside;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+#lang-menu ul li{
+	float: left;
+	margin: 0;
+	padding: 0;
+}
+
+#lang-menu a{
+	color: #757476;
+	font-size: 11px;
+	font-weight: bold;
+	margin-right: 11px;
+	text-decoration: none;
+}
+
+#lang-menu a:hover{
+	text-decoration: underline;
+}
+
+#top-menu {
+	float: right;
+	padding-top: 5px;
+	padding-right: 50px;
+}
+
+#top-menu ul{
+	list-style-image: none;
+	list-style-position: outside;
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+#top-menu ul li{
+	float: left;
+	margin: 0;
+	padding: 0;
+}
+
+#top-menu a{
+	color: #757476;
+	font-size: 11px;
+	margin-left: 10px;
+	text-decoration: none;
+}
+
+#top-menu a:hover{
+	text-decoration: underline;
+}
+/** HEADER - logo, lang-menu, top-menu - ende **/
+
+/** HAUPTNAVIGATION RED- start **/
+#hnavi-red {
+	float: left;
+	background: url(../gfx/bg_navi.gif) repeat-x left top;
+	border-bottom:1px solid #FFFFFF;
+	width: 810px !important;
+	width: 993px;
+	height: 20px !important;
+	height: 21px;
+	padding-left: 183px;
+}
+
+#hnavi-red div{
+	float: left;
+	padding-top:3px !important;
+	padding-top:0px;
+}
+	
+#hnavi-red a {
+	color:#FFFFFF;
+	font-size:11px;
+	height: 15px;
+	padding: 3px 8px 3px 8px !important;
+	padding: 3px 8px 3px 8px;
+	text-decoration:none;
+	text-transform:uppercase;
+}
+
+#hnavi-red a:hover, #hnavi-red a.act, #hnavi-red a.act:hover {
+	background: url(../gfx/bg_navi_act.gif) repeat-x;
+}
+/** HAUPTNAVIGATION RED- ende **/
+
+/** HEADER IMAGE - start **/
+#header-image {
+	float: left;
+	width: 992px;
+	height: 294px;
+	border-right: 1px solid #FFFFFF;
+}
+/** HEADER IMAGE - ende **/
+
+/** CONTENT - content, content-left, content-right - start **/
+#content {
+	float: left;
+	width: 993px;
+	overflow:hidden;
+}
+
+#content-left {
+	float: left;
+	*width: 962px; /*NEU Aenderung 19.11.2009 - ALT: width: 962px !important;*/
+	width: 962px; /*NEU Aenderung 19.11.2009 - ALT: width: 728px; */ 
+	padding-top: 20px;
+	padding-right: 15px;
+	padding-bottom: 0px;
+	padding-left: 15px;
+}
+
+#content-right {
+	float: left;
+	width: 234px;
+	background-color: #eaeaea;
+	border-right: 1px solid #FFFFFF;
+	padding: 20px 15px 15px 15px !important;
+}
+/** CONTENT - conten-left, content-right - ende **/
+
+/** TEASER 3 Elemente - teaser-lemente, teaser-item - start **/
+.teaser3-elemente {
+	float: left;
+	margin-bottom:20px; /*NEU Aenderung 19.11.2009*/
+}
+
+.teaser3-item {
+	float: left;
+	width: 227px;
+	margin-right:6px;
+	padding-bottom: 0px;
+}
+
+.teaser3-item-last {
+	float: left;
+	width: 227px;
+	padding-bottom: 0px;
+}
+
+.teaser3-item h2, .teaser3-item-last h2{
+	background:#808080 url(../gfx/bg_teaser_h2.gif) repeat-x scroll 0 0;
+	color:#FFFFFF;
+	font-weight:normal;
+	padding:7px 0 7px 5px;
+	text-transform:uppercase;
+	width:224px;	
+	*width: 227px;
+}
+
+.teaser3-item-content {
+	width: 227px;
+	border: 1px solid #d6d6d6;
+}
+
+.teaser3-item-more {
+	text-align:right;
+	height: 14px;
+}
+/** TEASER 3 Elemente - teaser-lemente, teaser-item - ende **/
+
+
+/** TOP THEMA - thema-item - start **/
+.thema-item {
+	float: left;
+	width: 234px;
+	padding-bottom: 15px;
+}
+
+.thema-item p{
+	padding: 3px 0px 10px 0px;
+	
+}
+
+p.thema-link {
+	padding: 0px 0px 5px 0px;
+}
+
+.thema-item a {
+	text-decoration: none;
+}
+
+.thema-item a:hover {
+	text-decoration: underline;
+}
+
+
+.thema-item h2{
+	background: url(../gfx/bg_thema_h2.gif) repeat-x;
+	color:#FFFFFF;
+	height:13px;
+	text-transform:uppercase;
+	width:229px !important;
+	width:234px;
+	padding-left: 5px !important;
+	font-weight: normal;
+}
+
+.thema-item h2 a{
+	color:#FFFFFF;
+	text-decoration: none;
+	display:block;
+}
+
+.thema-item h2 a:hover{
+	text-decoration: none;
+	display:block;
+}
+/** TOP THEMA - thema-item - ende **/
